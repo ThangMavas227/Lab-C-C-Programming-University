@@ -1,0 +1,20 @@
+-----------STUDENT REPORT-----------
+SE001 Phan Thanh Chau 7.92 B
+SE004 Pham Thanh Nam 7.02 B
+SE010 Le Thi Khanh 6.82 C
+SE009 Nguyen Ngoc Nam 6.10 C
+SE008 Vo Kim Chau 5.28 D
+SE006 Phan Ngoc Tu 5.16 D
+SE007 Huynh Thanh Chau 4.48 D
+SE005 Phan Ngoc An 4.44 D
+SE003 Huynh Thanh Tu 2.74 F
+SE002 Dang Ngoc Phuc 1.70 F
+CLASS AVERAGE: 5.17
+CLASS MAX: 7.92
+CLASS MIN: 1.70
+-----------SUMMARY---------
+STUDENT GRADE A: 0
+STUDENT GRADE B: 2
+STUDENT GRADE C: 2
+STUDENT GRADE D: 4
+STUDENT GRADE F: 2

@@ -1,0 +1,11 @@
+10
+SE001 Phan Thanh Chau 7.2 8.4
+SE002 Dang Ngoc Phuc 2.9 0.9
+SE003 Huynh Thanh Tu 6.7 0.1
+SE004 Pham Thanh Nam 7.2 6.9
+SE005 Phan Ngoc An 7.8 2.2
+SE006 Phan Ngoc Tu 9.9 2.0
+SE007 Huynh Thanh Chau 2.8 5.6
+SE008 Vo Kim Chau 2.4 7.2
+SE009 Nguyen Ngoc Nam 8.5 4.5
+SE010 Le Thi Khanh 6.7 6.9
